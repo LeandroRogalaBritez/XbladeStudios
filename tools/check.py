@@ -84,7 +84,7 @@ def check(root=ROOT, base_path="", production=False):
         print("\n".join(errors))
         return 1
     print(f"OK: {len(docs)} páginas; links internos, âncoras, imagens e metadados verificados.")
-    print("Pacote de publicação verificado." if production else "Prévia com noindex; app-ads.txt aguarda as linhas reais.")
+    print("Pacote de publicação verificado." if production else "Prévia com noindex.")
     return 0
 
 

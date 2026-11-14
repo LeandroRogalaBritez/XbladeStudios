@@ -106,13 +106,11 @@ URLs em inglês após implantação:
 
 ## app-ads.txt no GitHub Pages
 
-O arquivo ainda não existe: faltam as linhas oficiais do painel AdMob. Não deduza IDs nem use um arquivo vazio como configuração válida.
+`public/app-ads.txt` contém a linha fornecida pelo painel da AdMob e é incluído no pacote do site.
 
-**O AdMob procura `/app-ads.txt` na raiz do domínio.** Neste projeto, criar `public/app-ads.txt` publicaria em `/XbladeStudios/app-ads.txt`, o que não resolve a descoberta na raiz.
+**O AdMob procura `/app-ads.txt` na raiz do domínio.** A cópia em `/XbladeStudios/app-ads.txt` fica no subdiretório do projeto. No domínio padrão, a cópia que a AdMob usa é publicada pelo [repositório Pages da conta](https://github.com/LeandroRogalaBritez/leandrorogalabritez.github.io) em [leandrorogalabritez.github.io/app-ads.txt](https://leandrorogalabritez.github.io/app-ads.txt).
 
-Para o domínio padrão, o arquivo precisa estar em `https://leandrorogalabritez.github.io/app-ads.txt`, por meio do site de usuário no repositório `LeandroRogalaBritez.github.io`. A alternativa é atribuir um domínio próprio diretamente a este projeto; nesse caso, `public/app-ads.txt` fica na raiz desse domínio. Nenhum repositório adicional ou domínio foi criado.
-
-Depois de receber o trecho oficial e publicar no endereço correto, confirme resposta 200, texto simples, ausência de login/bloqueio e verificação no AdMob. O site do desenvolvedor nas lojas deve permitir descobrir esse domínio. [Guia oficial](https://support.google.com/admob/answer/9363762?hl=en-GB).
+Quando a AdMob fornecer uma nova linha, atualize as duas cópias. Confirme que a URL na raiz responde com HTTP 200 e serve o conteúdo como texto simples. O site do desenvolvedor na ficha do app deve usar esse domínio para que a AdMob localize o arquivo. [Guia oficial](https://support.google.com/admob/answer/9363762?hl=pt-BR).
 
 ## Referências oficiais
 
